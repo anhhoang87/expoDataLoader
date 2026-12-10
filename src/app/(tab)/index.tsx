@@ -3,13 +3,7 @@ import { StyleSheet, Text, View } from "react-native";
 import Home from "../../component/display";
 
 export async function loader() {
-  console.log("Generate home page static")
-  const response = await fetch('http://localhost:8080/KevinTeachesMe/homePage');
-
-  if (!response.ok) {
-    throw new Error(response.statusText);
-  }
-  return response.json();
+  return Promise.resolve({ foo: 'bar' });
 }
 
 export function ErrorBoundary({ error, retry }: ErrorBoundaryProps) {
