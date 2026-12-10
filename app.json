@@ -20,11 +20,14 @@
       "predictiveBackGestureEnabled": false
     },
     "web": {
-      "output": "server",
+      "output": "static",
       "favicon": "./assets/images/favicon.png"
     },
     "plugins": [
-      "expo-router",
+      [
+        "expo-router",
+        {}
+      ],
       [
         "expo-splash-screen",
         {
@@ -35,8 +38,9 @@
       ]
     ],
     "experiments": {
-      "typedRoutes": true,
-      "reactCompiler": true
+      "chunking": {
+        "mode": "granular"
+      }
     }
   }
 }
